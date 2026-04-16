@@ -1,0 +1,117 @@
+{
+  "slug": "timemixer-multiscale-forecast-studio",
+  "title": "TimeMixer Multiscale Forecast Studio",
+  "project_type": "ml",
+  "domain": "Multiscale Forecasting",
+  "summary": "Create a multiscale forecast studio that surfaces coarse versus fine-grained trend drivers and actionable planning insights.",
+  "tags": [
+    "timemixer",
+    "forecasting",
+    "multiscale",
+    "timeseries"
+  ],
+  "accent": "#b12cc8",
+  "secondary_accent": "#2c96a9",
+  "dashboard_metrics": [
+    {
+      "label": "Model Lift",
+      "value": "68%",
+      "delta": "+6.4%"
+    },
+    {
+      "label": "Serving P95",
+      "value": "167ms",
+      "delta": "-12ms"
+    },
+    {
+      "label": "Data Freshness",
+      "value": "6h",
+      "delta": "steady"
+    }
+  ],
+  "sample_features": {
+    "engagement_score": 119,
+    "tenure_days": 321,
+    "payment_miss_count": 1,
+    "segment": "consumer",
+    "priority_flag": true
+  },
+  "sample_metrics": {
+    "acquisition": 68.9,
+    "activation": 60.5,
+    "retention": 68.8,
+    "revenue": 121.3
+  },
+  "knowledge_base": [
+    "TimeMixer Multiscale Forecast Studio is positioned as a Multiscale Forecasting starter that emphasizes fast iteration, clear documentation, and production-friendly interfaces.",
+    "The primary value proposition is: Create a multiscale forecast studio that surfaces coarse versus fine-grained trend drivers and actionable planning insights.",
+    "Recommended operating model: ship a small API, add observability, validate outputs with stakeholder review, and monitor the top business KPI every week.",
+    "Typical stakeholders include analytics, operations, product, and leadership teams working on timemixer, forecasting, multiscale, timeseries.",
+    "Source paper: TimeMixer: Decomposable Multiscale Mixing for Time Series Forecasting",
+    "Official repo: https://github.com/kwuking/TimeMixer",
+    "Production differentiation focus: Turn upstream multiscale forecasting capabilities into a production-style application with operations-facing workflows.; Add deployment packaging, monitoring hooks, and screenshot-ready demos instead of notebook-only output.; Connect model behavior to concrete business decisions so the project is easier to evaluate and present."
+  ],
+  "research_key": "timemixer-multiscale-forecast-studio",
+  "research_score": 9.643,
+  "paper_title": "TimeMixer: Decomposable Multiscale Mixing for Time Series Forecasting",
+  "paper_url": "https://arxiv.org/abs/2405.14616",
+  "repo_url": "https://github.com/kwuking/TimeMixer",
+  "repo_org": "kwuking",
+  "why_high_score": [
+    "Official or primary upstream repo with 1908 GitHub stars.",
+    "Active maintenance signal with recent push at 2025-10-05T00:30:08Z.",
+    "[ICLR 2024] Official implementation of \"TimeMixer: Decomposable Multiscale Mixing for Time Series Forecasting\""
+  ],
+  "differentiation_hooks": [
+    "Turn upstream multiscale forecasting capabilities into a production-style application with operations-facing workflows.",
+    "Add deployment packaging, monitoring hooks, and screenshot-ready demos instead of notebook-only output.",
+    "Connect model behavior to concrete business decisions so the project is easier to evaluate and present."
+  ],
+  "app_archetype": "planner",
+  "ui_profile": {
+    "layout": "board",
+    "surface": "paper",
+    "font_stack": "\"Plus Jakarta Sans\", \"Segoe UI\", sans-serif",
+    "radius": 21,
+    "shadow": 49,
+    "eyebrow_style": "outline",
+    "module_columns": 3,
+    "hero_align": "center",
+    "headline_mode": "compact"
+  },
+  "app_modules": [
+    {
+      "label": "Scenario 01",
+      "title": "Forecast Input Studio",
+      "description": "Model a planning scenario from the primary business and operational levers.",
+      "endpoint": "/score",
+      "input_mode": "json",
+      "cta": "Run Scenario",
+      "prefill": "{\n  \"features\": {\n    \"engagement_score\": 119,\n    \"tenure_days\": 321,\n    \"payment_miss_count\": 1,\n    \"segment\": \"consumer\",\n    \"priority_flag\": true\n  }\n}",
+      "hint": "Forecast confidence and planning band will appear here.",
+      "span": "normal"
+    },
+    {
+      "label": "Scenario 02",
+      "title": "Variance Explorer",
+      "description": "Explain how actual metrics differ from the expected planning baseline.",
+      "endpoint": "/analyze",
+      "input_mode": "json",
+      "cta": "Analyze Variance",
+      "prefill": "{\n  \"metrics\": {\n    \"acquisition\": 68.9,\n    \"activation\": 60.5,\n    \"retention\": 68.8,\n    \"revenue\": 121.3\n  },\n  \"baseline\": {\n    \"acquisition\": 63.39,\n    \"activation\": 55.66,\n    \"retention\": 63.3,\n    \"revenue\": 111.6\n  }\n}",
+      "hint": "Variance summary and largest movement will appear here.",
+      "span": "wide"
+    },
+    {
+      "label": "Scenario 03",
+      "title": "Planning Memo",
+      "description": "Turn raw scenario inputs into a concise operational recommendation.",
+      "endpoint": "/recommend",
+      "input_mode": "json",
+      "cta": "Draft Memo",
+      "prefill": "{\n  \"prompt\": \"Recommend the next best action for TimeMixer Multiscale Forecast Studio.\",\n  \"features\": {\n    \"engagement_score\": 119,\n    \"tenure_days\": 321,\n    \"payment_miss_count\": 1,\n    \"segment\": \"consumer\",\n    \"priority_flag\": true\n  },\n  \"metrics\": {\n    \"acquisition\": 68.9,\n    \"activation\": 60.5,\n    \"retention\": 68.8,\n    \"revenue\": 121.3\n  }\n}",
+      "hint": "Decision memo and next steps will appear here.",
+      "span": "normal"
+    }
+  ]
+}
